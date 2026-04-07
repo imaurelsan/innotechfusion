@@ -53,7 +53,7 @@ deploy:
   stage: deploy
   image: alpine:3.20
   script:
-    - echo "Déploiement manuel à effectuer en local avec : podman compose up --build -d"
+    - echo "Manual deploy step run podman compose up --build -d locally"
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
       when: manual
