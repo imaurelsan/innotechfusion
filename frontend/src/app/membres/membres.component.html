@@ -1,0 +1,37 @@
+<div style="padding: 2rem; max-width: 1100px; margin: 0 auto;">
+  <h1>Émargement – Élection du conseil d'administration</h1>
+
+  <p *ngIf="errorMessage" style="color: #b91c1c; font-weight: 600;">
+    {{ errorMessage }}
+  </p>
+
+  <table class="membres-table">
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Prénom</th>
+        <th>Date de naissance</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let membre of membres">
+        <td>{{ membre.nom }}</td>
+        <td>{{ membre.prenom }}</td>
+        <td>{{ membre.dateNaissance | date:'dd/MM/yyyy' }}</td>
+        <td>
+          <button
+            *ngIf="!membre.aVote"
+            (click)="voter(membre)"
+            style="cursor: pointer; padding: 4px 12px;"
+            [attr.aria-label]="'Enregistrer le vote de ' + membre.prenom + ' ' + membre.nom">
+            Voter
+          </button>
+          <span *ngIf="membre.aVote" style="color: green; font-weight: bold;">
+            ✅ A voté
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7f9fc;
+  color: #1f2937;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.membres-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.membres-table th,
+.membres-table td {
+  border: 1px solid #d1d5db;
+  padding: 8px;
+}
+
+.membres-table thead {
+  background-color: #f0f0f0;
+}
