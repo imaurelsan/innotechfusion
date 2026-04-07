@@ -50,4 +50,3 @@ npm run test:ci
 ## Structure du projet
 Voir `docs/architecture.md`.
 
-
